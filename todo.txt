@@ -1,4 +1,4 @@
-(D) 02 Alarm for bedtime game for the kids
+x 2026-12-08 02 Alarm for bedtime game for the kids
 (E) 03 Bring up some worthy DVDs 
 (E) 02 Give laptop screen a good clean +Overhead
 (E) 02 Go thought calendar and find at least one 'thank you's  you *can* make  +Overhead  
@@ -7,7 +7,7 @@
 (E) 02 event  Setup regular iphone backup of iCloud  @online
 (C) 02 event Book Winter Sun holiday
 (E) 03 Cut nails +Health    
-(E) 03 Log weight +Health   
+x 2026-12-08 03 Log weight +Health   
 (E) 04 Update Leo calendar @leo @offline
 (D) 05 Check starred messages in kat whatsapp  +offline
 (E) 05 Cut Nova and Leo nails +Health    
