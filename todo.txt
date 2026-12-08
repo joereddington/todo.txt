@@ -1,21 +1,3 @@
-(A - Management) 30 Review the new course wiki and add modules on Akari +RHUL
-(A Family) 30 Work thought todos on Bloodhound @online
-(A) 60 Marking +RHUL 
-(B S) 60 Next draft of ethics application +RHUL
-(B) 60 Make proper risk assessment for ethics application
-(C) 02 event Book Winter Sun holiday
-(C) 10 Check wishlist @online
-(C) 10 Phone and Book a Test drive for a Citroen e-C3 
-(C) 15 Phone to find out about  Disney Express luggage transfer   @online
-(C) 15 Review RHUL projects +RHUL 
-(C) 15 Review Wheel Of life Projects
-(C) 15 Review projects
-(C) 15 Work out the exact Christmas leave +RHUL +online
-(C) 20 Process all the 'ongoing' files and make sure they have a live next action or calendar +online
-(D) 15 Setup development deployment +online +RHUL
-(D) 26 Create a draft of the PFHEA application  +RHUL
-(D) 30 Slime all the tyres  @offline
-(D) 50 Kat) build the shelves in the garage @offline
 (E) 02 Give laptop screen a good clean +Overhead
 (E) 02 Go thought calendar and find at least one 'thank you's  you *can* make  +Overhead  
 (E) 02 Let Kat know my stress chart 
@@ -27,28 +9,45 @@
 (E) 05 Do another review of the circle line @offline
 (E) 05 Look up car annual millage  @offline
 (E) 10 B&Q trim for the bedroom cupboard  @car
+(F) 10 Buy haircutting set for leo @online
+(C) 10 Check wishlist @online
 (E) 10 Clean out Fridge +offline +podcast
 (E) 10 Confirm plans for next two weekends.+Overhead @phone   
 (E) 10 Find out about Nova foot 
 (E) 10 Get £20 in 10ps for Nova and Leo 
 (E) 10 Investigate disability pass for disneyland @online
 (E) 10 Listen to  Randy Pausch Talk +Overhead @phone  
+(C) 10 Phone and Book a Test drive for a Citroen e-C3 
 (E) 10 Ping Maths 
 (E) 10 Review the savings rates spreadsheet +online
 (E) 10 Upgrade the NOT NO don't won't things 
 (E) 10 Work out the EQT expenses since 29/08/26 @online
 (E) 10 Work through the WOMBAT todos @online
 (E) 15 Empty Joe inbox completely +Overhead +podcast
+(C) 15 Phone to find out about  Disney Express luggage transfer   @online
 (E) 15 Process the next set of photos on desktop
+(C) 15 Review RHUL projects +RHUL 
+(C) 15 Review Wheel Of life Projects
+(C) 15 Review projects
+(D) 15 Setup development deployment +online +RHUL
+(C) 15 Work out the exact Christmas leave +RHUL +online
 (E) 20 Do full accounts algorithm   @online
 (E) 20 Get Pages read to the next 1000 pages
+(C) 20 Process all the 'ongoing' files and make sure they have a live next action or calendar +online
 (E) 20 Read 10 pages of the official "paper book you are reading" or throw it away and pick a new one 
 (E) 20 Review your highlights and notes from Kindle books (https://read.amazon.com/notebook)  (https://www.dropbox.com/preview/Kindle%20Clippings/My%20Clippingsold.txt?role=personal)  +Overhead
 (E) 20 process Garage inbox.  +offline
+(D) 26 Create a draft of the PFHEA application  +RHUL
 (E) 30 Push on the Google Ads again @online
+(A - Management) 30 Review the new course wiki and add modules on Akari +RHUL
 (E) 30 Run mgit status on the git directory and process all alerts  +RHUL @online
 (E) 30 Set up topics list for Family meeting  @Offline
+(D) 30 Slime all the tyres  @offline
+(A Family) 30 Work thought todos on Bloodhound @online
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm  
+(D) 50 Kat) build the shelves in the garage @offline
+(B) 60 Make proper risk assessment for ethics application
+(A) 60 Marking +RHUL 
+(B S) 60 Next draft of ethics application +RHUL
 (E) 60 Run mgit status on the git directory and process all alerts  +RHUL 
-(F) 10 Buy haircutting set for leo @online
