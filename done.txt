@@ -10633,3 +10633,50 @@ x 2026-11-23 TSE +Health
 x 2026-11-27 1. Looking for urgent: Check Calendar and reminders and notebooks  @singleton +PlanningAndTracking  
 x 2026-11-27 Delete and then assess task priorities (look at http://127.0.0.1:4000/2017/03/19/making-your-priority-list-actually-work/html first) 
 x 2026-11-27 process emotional todo list.  @offline
+x 2026-12-07 Fill out Gratitude Book  @offline
+x 2026-12-07 Check website update @online
+x 2026-12-07 Buy the sewing machine @online
+x 2026-12-07 Check you have ingredients for three levels of basic food - salad - scrabmled tofu
+x 2026-12-07 Family meeting 
+x 2026-12-07 Fill out the dates on your year planner @online
+x 2026-12-07 Gratitude blog post @offline
+x 2026-12-07 Login to CloudFlare
+x 2026-12-07 Run multi-git-status on both aws servers to make sure all code is uploaded.  
+x 2026-12-07 Run the OBZ archive command and save to an external drive.  +EQT (details at 12/12/22) 
+x 2026-12-07 Sort out tax and insurance 
+x 2026-12-07 x:2026-12-07 Write the risk assessment
+x 2026-12-07 deploy any commits from OVF that are hanging around. 
+x 2026-12-07 10 Get a sim card from Asda @car
+x 2026-12-07 10 Test VC sensor on other side again  @garage
+x 2026-12-07 Sync the photoshop directroy
+x 2026-12-07 Any Chocolate should be in the car or outside fridge (assuming winter)  
+x 2026-12-07 Arrange to see §e:U2FsdGVkX1+CdjDvzorpn6gqbv9OgwzT/wXTpMNKWc4=§
+x 2026-12-07 Backup AWS +EQT
+x 2026-12-07 Check Passports are in the safe
+x 2026-12-07 Check that everything in the 'in process' box really does have a task+Overhead   +EQT
+x 2026-12-07 Check the last time §e:U2FsdGVkX18e4dSc7UPajr6opVoESIiCeqyZawbCs2Q=§ called you +Family @phone   
+x 2026-12-07 Contact §e:U2FsdGVkX18YzL62ZWaIGXGiMMQ+Iuvx81cvznpIv1k=§ for advice about something  
+x 2026-12-07 Do something genuinely nice for §e:U2FsdGVkX1/jHkQjxS8m0DEs/epwc3SIRl2yYxHMBzc=§ +Family
+x 2026-12-07 Post to Vegan Facebook group  @phone   
+x 2026-12-07 Trim nose hair +Health    
+x 2026-12-07 Spend 20 minutes or so considering the fruits of long term goals +Overhead +EQT
+x 2026-12-07 Set up allocation for presentations 
+x 2026-12-07 Save a nice family memory +Family @phone    
+x 2026-12-07 Run the ICO backup code
+x 2026-12-07 Look at list of topics and ring §e:U2FsdGVkX19WbLrOTMYO0bkqz6MOP/OQe8b1WJ4GTb0=§ +Family @phone   
+x 2026-12-07 Make sure you have a continual professional development practice happening  
+x 2026-12-07 Learn something new about vim in http://learnvimscriptthehardway.stevelosh.com/chapters/17.html +EQT  
+x 2026-12-07 Go through phone and save all of the numbers +Overhead  @phone   
+x 2026-12-07 10 Contact dentist @phone
+x 2026-12-07 Review Menu speadsheet for the week +Family  @phone   
+x 2026-12-07 Review starred items in feeds +Overhead 
+x 2026-12-07 Write the feedback quiz 
+x 2026-12-07 Publicly thank someone +Overhead  
+x 2026-12-07 Process the 'to put in Evernote' folder and add to database +Overhead   +EQT 
+x 2026-12-07 Go though documents folder and put everything you want to save in Dropbox.
+x 2026-12-07 Check your vitimin box @offline
+x 2026-12-07 15 Cut wood for shelves @offline +podcast
+x 2026-12-07 02 Review (days since) app counts +Overhead  https://joereddington.github.io/2020/09/18/dayssince.html 
+x 2026-12-07 Check ranking scripts +Overhead
+x 2026-12-07 10 Empty whatsapp and facebook inboxes. +Overhead  
+x 2026-12-07 Floss +Health   
