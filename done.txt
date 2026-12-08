@@ -10685,3 +10685,5 @@ x 2026-12-08 02 Sunday alarm for litter picking  +phone
 x 2026-12-08 03 Log weight +Health   
 x 2026-12-08 05 Check starred messages in kat whatsapp  +offline
 x 2026-12-08 02 event Book Winter Sun holiday
+x 2026-12-08 10 Check wishlist @online
+x 2026-12-08 60 Marking +RHUL 

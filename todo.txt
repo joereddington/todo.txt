@@ -10,7 +10,6 @@
 (E) 05 Look up car annual millage  @offline
 (E) 10 B&Q trim for the bedroom cupboard  @car
 (F) 10 Buy haircutting set for leo @online
-(C) 10 Check wishlist @online
 (E) 10 Clean out Fridge +offline +podcast
 (E) 10 Confirm plans for next two weekends.+Overhead @phone   
 (E) 10 Find out about Nova foot 
@@ -48,6 +47,5 @@
 (E) 50 Do full accounts algorithm  
 (D) 50 Kat) build the shelves in the garage @offline
 (B) 60 Make proper risk assessment for ethics application
-(A) 60 Marking +RHUL 
 (B S) 60 Next draft of ethics application +RHUL
 (E) 60 Run mgit status on the git directory and process all alerts  +RHUL 
