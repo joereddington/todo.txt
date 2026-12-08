@@ -10680,3 +10680,7 @@ x 2026-12-07 02 Review (days since) app counts +Overhead  https://joereddington.
 x 2026-12-07 Check ranking scripts +Overhead
 x 2026-12-07 10 Empty whatsapp and facebook inboxes. +Overhead  
 x 2026-12-07 Floss +Health   
+x 2026-12-08 02 Alarm for bedtime game for the kids
+x 2026-12-08 02 Sunday alarm for litter picking  +phone
+x 2026-12-08 03 Log weight +Health   
+x 2026-12-08 05 Check starred messages in kat whatsapp  +offline
