@@ -1,5 +1,4 @@
 (A - Management) 30 Review the new course wiki and add modules on Akari +RHUL @online
-x 2026-12-09 (A Family) 30 Load Bloodhound, review the excel file, see what todos need putting into place, send Kat the excel file  
 (A) Contact L about corporation tax  @online
 (A) Draft for CDC @online
 (B S) 60 Next draft of ethics application +RHUL @offline
@@ -9,7 +8,6 @@ x 2026-12-09 (A Family) 30 Load Bloodhound, review the excel file, see what todo
 (C) 15 Review RHUL projects +RHUL  @offline
 (C) 15 Review Wheel Of life Projects @offline
 (C) 15 Work out the exact Christmas leave +RHUL +online
-(C) 20 Process all the 'ongoing' files and make sure they have a live next action or calendar +online
 (C) Get flu jab 
 (D) 15 Setup development deployment +online +RHUL
 (D) 30 Slime all the tyres  @offline @podcast
@@ -47,3 +45,4 @@ x 2026-12-09 (A Family) 30 Load Bloodhound, review the excel file, see what todo
 (E) Sew magnets in the aga covers @offline
 (E) Share some sample reports with project supervisors @online
 (E) Workout the keyboard access mode
+(E) Created gdprwrapper.tex for 
