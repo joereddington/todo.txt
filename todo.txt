@@ -25,7 +25,6 @@
 (E) 10 Listen to  Randy Pausch Talk +Overhead @phone   @offline @podcast
 (E) 10 Review the savings rates spreadsheet +online
 (E) 10 Work out the EQT expenses since 29/08/26 @online
-(E) 10 Work through the WOMBAT todos @online
 (E) 10 Write the 'everything you need to know about introducting CASPER to a new team' document.  @offline
 (E) 15 Empty Joe inbox completely +Overhead +podcast @offline
 (E) 15 Process the next set of photos on desktop @offline
@@ -45,4 +44,4 @@
 (E) Sew magnets in the aga covers @offline
 (E) Share some sample reports with project supervisors @online
 (E) Workout the keyboard access mode
-(E) Created gdprwrapper.tex for 
+(E) Review the GDPR notes
