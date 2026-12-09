@@ -17,7 +17,8 @@
 (E) 03 Cut nails +Health     @offline
 (E) 04 Update Leo calendar @leo @offline
 (E) 05 Do another review of the circle line @offline
-(E) 05 Look up car annual millage  @offline
+(E) 05 Check your spreadsheet for car annual millage  @offline
+(E) 20 Get fabric @offline @car 
 (E) 10 B&Q trim for the bedroom cupboard  @car @offline
 (E) 10 Find out about Nova foot  @online
 (E) 10 Get £20 in 10ps for Nova and Leo @car
@@ -38,7 +39,6 @@
 (E) 50 Do full accounts algorithm   @online
 (E) 60 Run mgit status on the git directory and process all alerts  +RHUL  @online
 (E) Clear out car @offline @podcast
-(E) Find out what the V status is @online @phone
 (E) Lookp ECHP details @online
 (E) Put Leo's NHS assessment in the set of documents @online
 (E) Sew magnets in the aga covers @offline
