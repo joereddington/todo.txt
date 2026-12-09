@@ -32,7 +32,7 @@
 (E) 20 Read 10 pages of the official "paper book you are reading" or throw it away and pick a new one  @offline
 (E) 20 Review your highlights and notes from Kindle books (https://read.amazon.com/notebook)  (https://www.dropbox.com/preview/Kindle%20Clippings/My%20Clippingsold.txt?role=personal)  +Overhead @online
 (E) 20 process Garage inbox.  +offline @podcast
-(E) Apply for Nimbus and National Disability card 
+(E) Apply for National Disability card 
 (E) 30 Push on the Google Ads again @online
 (E) 30 Run mgit status on the git directory and process all alerts  +RHUL @online
 (E) 40 Another Feynman Lecture @online
