@@ -10716,3 +10716,5 @@ x 2026-12-10 Apply for National Disability card
 x 2026-12-10 Review the GDPR notes
 x 2026-12-10 Share some sample reports with project supervisors @online
 x 2026-12-10 60 Run mgit status on the git directory and process all alerts  +RHUL  @online
+x 2026-12-10 15 Review RHUL projects +RHUL  @offline
+x 2026-12-10 20 Review your highlights and notes from Kindle books (https://read.amazon.com/notebook)  (https://www.dropbox.com/preview/Kindle%20Clippings/My%20Clippingsold.txt?role=personal)  +Overhead @online

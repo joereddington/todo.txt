@@ -3,7 +3,6 @@
 (B S) 60 Next draft of ethics application +RHUL @offline
 (B) 60 Make proper risk assessment for ethics application @offline
 (C) 10 Phone and Book a Test drive for a Citroen e-C3  @online
-(C) 15 Review RHUL projects +RHUL  @offline
 (C) 15 Review Wheel Of life Projects @offline
 (C) 15 Work out the exact Christmas leave +RHUL +online
 (D) 15 Setup development deployment +online +RHUL
@@ -25,7 +24,6 @@
 (E) 15 Process the next set of photos on desktop @offline
 (E) 20 Get fabric @offline @car 
 (E) 20 Read 10 pages of the official "paper book you are reading" or throw it away and pick a new one  @offline
-(E) 20 Review your highlights and notes from Kindle books (https://read.amazon.com/notebook)  (https://www.dropbox.com/preview/Kindle%20Clippings/My%20Clippingsold.txt?role=personal)  +Overhead @online
 (E) 20 process Garage inbox.  +offline @podcast
 (E) 30 Push on the Google Ads again @online
 (E) 40 Another Feynman Lecture @online
