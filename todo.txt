@@ -30,6 +30,5 @@
 (E) 30 Push on the Google Ads again @online
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm   @online
-(E) 60 Run mgit status on the git directory and process all alerts  +RHUL  @online
 (E) Clear out car @offline @podcast
 (E) Put Leo's NHS assessment in the set of documents @online

@@ -10715,3 +10715,4 @@ x 2026-12-10 Sew magnets in the aga covers @offline
 x 2026-12-10 Apply for National Disability card 
 x 2026-12-10 Review the GDPR notes
 x 2026-12-10 Share some sample reports with project supervisors @online
+x 2026-12-10 60 Run mgit status on the git directory and process all alerts  +RHUL  @online
