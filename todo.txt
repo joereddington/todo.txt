@@ -31,8 +31,5 @@
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm   @online
 (E) 60 Run mgit status on the git directory and process all alerts  +RHUL  @online
-(E) Apply for National Disability card 
 (E) Clear out car @offline @podcast
 (E) Put Leo's NHS assessment in the set of documents @online
-(E) Review the GDPR notes
-(E) Share some sample reports with project supervisors @online
