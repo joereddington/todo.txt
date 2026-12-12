@@ -1,28 +1,16 @@
-(A) Draft for CDC @online
-(B S) 60 Next draft of ethics application +RHUL @offline
-(B) 60 Make proper risk assessment for ethics application @offline
-(C) 10 Phone and Book a Test drive for a Citroen e-C3  @online
 (C) 15 Review Wheel Of life Projects @offline
-(C) 15 Work out the exact Christmas leave +RHUL +online
-(D) 15 Setup development deployment +online +RHUL
 (D) 30 Slime all the tyres  @offline @podcast
 (D) 50 Kat) build the shelves in the garage @offline @podcast
-(E) 02 Go thought calendar and find at least one 'thank you's  you *can* make  +Overhead   @offline
-(E) Find and send the TA hours for UG next term 
-(C) Mark interim reports
-(E) Email M with - here is what I think my role is
-(E) Make a list/map of network security things that need putting into the correct places and dealing with. 
-(E) 04 Update Leo calendar @leo @offline
 (E) 02 event for photo advent calendar next year 
+(E) 04 Update Leo calendar @leo @offline
 (E) 05 Check your spreadsheet for car annual millage  @offline
 (E) 05 Do another review of the circle line @offline
 (E) 10 B&Q trim for the bedroom cupboard  @car @offline
 (E) 10 Find out about Nova foot  @online
 (E) 10 Get £20 in 10ps for Nova and Leo @car
-(E) 10 Listen to  Randy Pausch Talk +Overhead @phone   @offline @podcast
+(E) 10 Listen to Randy Pausch Talk +Overhead @phone   @offline @podcast
 (E) 10 Review the savings rates spreadsheet +online
 (E) 10 Work out the EQT expenses since 29/08/26 @online
-(E) 10 Write the 'everything you need to know about introducing CASPER to a new team' document.  @offline
 (E) 15 Empty Joe inbox completely +Overhead +podcast @offline
 (E) 15 Process the next set of photos on desktop @offline
 (E) 20 Get fabric @offline @car 
@@ -33,3 +21,15 @@
 (E) 50 Do full accounts algorithm   @online
 (E) Clear out car @offline @podcast
 (E) Put Leo's NHS assessment in the set of documents @online
+(E) CASPER should have a 'x people currently filling out' option  
+(A) Mark presentations  +RHUL
+(C) Mark interim reports +RHUL
+(A) Draft for CDC @online +RHUL
+(B) 60 Make proper risk assessment for ethics application @offline +RHUL
+(E) Email M with - here is what I think my role is +RHUL
+(E) Find and send the TA hours for UG next term  +RHUL
+(E) Make a list/map of network security things that need putting into the correct places and dealing with.  +RHUL
+(B S) 60 Next draft of ethics application +RHUL @offline
+(C) 15 Work out the exact Christmas leave +RHUL +online
+(D) 15 Setup development deployment +online +RHUL
+(E) Release the GDPR notes +RHUL
