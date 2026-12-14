@@ -1,10 +1,8 @@
 (A) 15 Do another Google Takeout 
-(E) Lookup reasearch ethics and intergrity training 
 (A) Draft for CDC @online +RHUL
 (A) Mark presentations  +RHUL
 (B S) 60 Next draft of ethics application +RHUL @offline
 (B) 15 Process the next set of photos on desktop @offline
-(B) 60 Make proper risk assessment for ethics application @offline +RHUL
 (C) 15 Review Wheel Of life Projects @offline
 (C) 15 Work out the exact Christmas leave +RHUL +online
 (C) Mark interim reports +RHUL
@@ -34,5 +32,6 @@
 (E) Clear out car @offline @podcast
 (E) Email M with - here is what I think my role is +RHUL
 (E) Find and send the TA hours for UG next term  +RHUL
+(E) Lookup reasearch ethics and intergrity training 
 (E) Make a list/map of network security things that need putting into the correct places and dealing with.  +RHUL
 (E) Put Leo's NHS assessment in the set of documents @online
