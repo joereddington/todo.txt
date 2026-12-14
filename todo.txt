@@ -10,11 +10,7 @@
 (D) 15 Setup development deployment +online +RHUL
 (D) 30 Slime all the tyres  @offline @podcast
 (D) 50 Kat) build the shelves in the garage @offline @podcast
-(E) 02 Event bader about teams thing 
-(E) 02 event ask Admin person for permissions for incoming modules. 
-(E) 02 event for photo advent calendar next year 
 (E) 04 Update Leo calendar @leo @offline
-(E) 05 Check your spreadsheet for car annual millage  @offline
 (E) 05 Do another review of the circle line @offline
 (E) 10 B&Q trim for the bedroom cupboard  @car @offline
 (E) 10 Find out about Nova foot  @online
@@ -33,8 +29,7 @@
 (E) CASPER should have a 'x people currently filling out' option  
 (E) Clear out car @offline @podcast
 (E) Email M with - here is what I think my role is +RHUL
-(E) Email abotu the EE TA 
+(E) Email about the EE TA 
 (E) Find and send the TA hours for UG next term  +RHUL
 (E) Lookup reasearch ethics and intergrity training 
-(E) Make a list/map of network security things that need putting into the correct places and dealing with.  +RHUL
 (E) Put Leo's NHS assessment in the set of documents @online

@@ -10724,3 +10724,7 @@ x 2026-12-11 10 Write the 'everything you need to know about introducing CASPER 
 x 2026-12-11 02 Go thought calendar and find at least one 'thank you's  you *can* make  +Overhead   @offline
 x 2026-12-12 10 Phone and Book a Test drive for a Citroen e-C3  @online
 x 2026-12-14 60 Make proper risk assessment for ethics application @offline +RHUL
+x 2026-12-14 02 Event bader about teams thing 
+x 2026-12-14 02 event ask Admin person for permissions for incoming modules. 
+x 2026-12-14 02 event for photo advent calendar next year 
+x 2026-12-14 05 Check your spreadsheet for car annual millage  @offline
