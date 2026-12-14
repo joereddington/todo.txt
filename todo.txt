@@ -31,6 +31,9 @@
 (E) CASPER should have a 'x people currently filling out' option  
 (E) Clear out car @offline @podcast
 (E) Email M with - here is what I think my role is +RHUL
+(E) 02 Event bader about teams thing 
+(E) 02 event ask Admin person for permissions for incoming modules. 
+(E) Email abotu the EE TA 
 (E) Find and send the TA hours for UG next term  +RHUL
 (E) Lookup reasearch ethics and intergrity training 
 (E) Make a list/map of network security things that need putting into the correct places and dealing with.  +RHUL
