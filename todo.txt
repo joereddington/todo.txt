@@ -1,35 +1,30 @@
-(A) 15 Do another Google Takeout 
+(E) Clear out car @offline @podcast
+(E) 20 Get fabric @offline @car 
+(E) 10 Get £20 in 10ps for Nova and Leo @car
+(E) 10 B&Q trim for the bedroom cupboard  @car @offline
 (A) Draft for CDC @online +RHUL
-(A) Mark presentations  +RHUL
 (B S) 60 Next draft of ethics application +RHUL @offline
-(B) 15 Process the next set of photos on desktop @offline
 (C) 15 Review Wheel Of life Projects @offline
-(C) 15 Work out the exact Christmas leave +RHUL +online
-(C) Mark interim reports +RHUL
-(C) Rejig CASPER for next year +RHUL @online
+(C) 99 Mark interim reports +RHUL
+(C) Write out CASPER plan for next year +RHUL @online
 (D) 15 Setup development deployment +online +RHUL
 (D) 30 Slime all the tyres  @offline @podcast
 (D) 50 Kat) build the shelves in the garage @offline @podcast
 (E) 04 Update Leo calendar @leo @offline
 (E) 05 Do another review of the circle line @offline
-(E) 10 B&Q trim for the bedroom cupboard  @car @offline
 (E) 10 Find out about Nova foot  @online
-(E) 10 Get £20 in 10ps for Nova and Leo @car
 (E) 10 Listen to Randy Pausch Talk +Overhead @phone   @offline @podcast
 (E) 10 Review the savings rates spreadsheet +online
 (E) 10 Work out the EQT expenses since 29/08/26 @online
 (E) 15 Empty Joe inbox completely +Overhead +podcast @offline
-(E) 20 Get fabric @offline @car 
 (E) 20 Read 10 pages of the official "paper book you are reading" or throw it away and pick a new one  @offline
 (E) 20 process Garage inbox.  +offline @podcast
 (E) 30 Push on the Google Ads again @online
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm   @online
-(E) 50 Release the GDPR notes +RHUL
+(E) 50 Review the GDPR notes +RHUL 
 (E) CASPER should have a 'x people currently filling out' option  
-(E) Clear out car @offline @podcast
 (E) Email M with - here is what I think my role is +RHUL
-(E) Email about the EE TA 
 (E) Find and send the TA hours for UG next term  +RHUL
-(E) Lookup reasearch ethics and intergrity training 
+(E) Lookup research ethics and integrity training 
 (E) Put Leo's NHS assessment in the set of documents @online

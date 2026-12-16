@@ -10728,3 +10728,8 @@ x 2026-12-14 02 Event bader about teams thing
 x 2026-12-14 02 event ask Admin person for permissions for incoming modules. 
 x 2026-12-14 02 event for photo advent calendar next year 
 x 2026-12-14 05 Check your spreadsheet for car annual millage  @offline
+x 2026-12-16 Mark presentations  +RHUL
+x 2026-12-16 15 Process the next set of photos on desktop @offline
+x 2026-12-16 15 Work out the exact Christmas leave +RHUL +online
+x 2026-12-16 Email about the EE TA 
+x 2026-12-16 15 Do another Google Takeout 
