@@ -23,8 +23,6 @@
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm   @online
 (E) 50 Review the GDPR notes +RHUL 
-(E) CASPER should have a 'x people currently filling out' option  
-(E) Email M with - here is what I think my role is +RHUL
 (E) Find and send the TA hours for UG next term  +RHUL
 (E) Lookup research ethics and integrity training 
 (E) Put Leo's NHS assessment in the set of documents @online
