@@ -10735,3 +10735,5 @@ x 2026-12-16 Email about the EE TA
 x 2026-12-16 15 Do another Google Takeout 
 x 2026-12-16 CASPER should have a 'x people currently filling out' option  
 x 2026-12-16 Email M with - here is what I think my role is +RHUL
+x 2026-12-16 Write out CASPER plan for next year +RHUL @online
+x 2026-12-16 15 Setup development deployment +online +RHUL
