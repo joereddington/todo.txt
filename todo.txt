@@ -1,6 +1,3 @@
-(A) Draft for CDC @online +RHUL
-(A) Send Email to J about the CDC sheet
-(B S) 60 Next draft of ethics application +RHUL @offline
 (C) 15 Review Wheel Of life Projects @offline
 (C) 99 Mark interim reports +RHUL
 (C) Update the staff.json file and email staff members 'here is the post I intend to put on Moodle' 
@@ -17,5 +14,5 @@
 (E) 50 Do full accounts algorithm   @online
 (E) 50 Review the GDPR notes +RHUL 
 (E) Clear out car @offline @podcast
-(E) Find and send the TA hours for UG next term  +RHUL
+(E) Follow up about TA hours 
 (E) Put Leo's NHS assessment in the set of documents @online
