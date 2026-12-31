@@ -8,7 +8,6 @@
 (E) 10 Get £20 in 10ps for Nova and Leo @car for positivity 
 (E) 10 Review the savings rates spreadsheet +online
 (E) 10 Work out the EQT expenses since 29/08/26 @online
-x 2026-12-30 15 Empty Joe inbox completely +Overhead +podcast @offline
 (E) 40 Another Feynman Lecture @online
 (E) 50 Do full accounts algorithm   @online
 (E) 50 Review the GDPR notes +RHUL 
@@ -16,5 +15,4 @@ x 2026-12-30 15 Empty Joe inbox completely +Overhead +podcast @offline
 (E) Follow up about TA hours 
 (E) Put Leo's NHS assessment in the set of documents @online
 (E) Find a new insurance provider for Car 
-(E) More on the garage shelves - paint with the danish oil 
 (E) Coffee project - all of the coffee  
